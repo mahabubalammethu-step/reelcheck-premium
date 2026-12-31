@@ -197,6 +197,75 @@ input[type=range]{width:100%;accent-color:var(--accent);height:36px}
 @media(max-width:980px){.checker{grid-template-columns:1fr}}
 @media(max-width:620px){.report-top{grid-template-columns:1fr;justify-items:center;text-align:center}.badges{justify-content:center}.meters{grid-template-columns:1fr}.reach-grid{gap:9px}.reach-box{padding:12px}.card{padding:20px}}
 
+/* link check */
+.tool-view{display:none;padding-top:36px}
+.tool-view.active{display:block}
+.tool-bar{position:sticky;top:67px;z-index:55;padding:14px 0 4px;background:linear-gradient(180deg,rgba(6,9,15,.92),rgba(6,9,15,.75) 78%,transparent);backdrop-filter:blur(14px)}
+@media(max-width:560px){.tool-bar{top:63px}.tool-tabs{gap:6px}.tool-tabs a{padding:8px 11px;font-size:12px;min-height:38px}.tool-tabs a .free-tag{display:none}}
+.tool-tabs{display:flex;gap:8px;flex-wrap:wrap;margin:0}
+.tool-tabs a{border:1px solid var(--line);background:rgba(255,255,255,.04);color:var(--muted);border-radius:999px;padding:10px 17px;font-weight:800;font-size:13.5px;min-height:42px;display:inline-flex;align-items:center;gap:8px}
+.tool-tabs a:hover{color:#fff;border-color:rgba(255,255,255,.32)}
+.tool-tabs a.on{background:var(--accent);color:#101a05;border-color:var(--accent)}
+.tool-tabs a .free-tag{font-size:10px;letter-spacing:.06em;background:rgba(0,0,0,.18);border-radius:999px;padding:2px 8px}
+.steps-row{display:flex;gap:8px;margin-bottom:20px}
+.steps-row span{flex:1;text-align:center;font-size:11.5px;font-weight:800;color:var(--dim);padding-top:10px;border-top:3px solid rgba(255,255,255,.12);line-height:1.45}
+.steps-row span.on{color:var(--accent);border-top-color:var(--accent)}
+.link-row{position:relative}
+.link-row input{width:100%;background:#0c1222;color:#fff;border:1px solid var(--line);border-radius:13px;padding:15px 15px 15px 44px;font-weight:600;min-height:54px;font-size:14.5px}
+.link-row input:focus{outline:2px solid var(--accent);outline-offset:1px;border-color:transparent}
+.link-row svg{position:absolute;left:15px;top:50%;transform:translateY(-50%);color:var(--dim)}
+.link-row.err input{border-color:var(--red)}
+.field-err{display:none;color:var(--red);font-size:12.5px;font-weight:700;margin-top:8px;line-height:1.55}
+.field-err.show{display:block}
+.plat-badge{display:none;margin-top:10px;font-size:12.5px;font-weight:800;color:var(--cyan);align-items:center;gap:7px}
+.plat-badge.show{display:inline-flex}
+textarea{width:100%;background:#0c1222;color:#fff;border:1px solid var(--line);border-radius:13px;padding:13px 14px;font-weight:600;min-height:74px;resize:vertical;font:inherit;font-size:14.5px;line-height:1.6}
+textarea:focus{outline:2px solid var(--accent);outline-offset:1px;border-color:transparent}
+.free-meter{display:flex;align-items:center;gap:12px;border:1px solid var(--line);border-radius:14px;padding:13px 15px;background:rgba(255,255,255,.03);margin-bottom:17px}
+.free-meter .dots{display:flex;gap:6px;flex:none}
+.free-meter .dots i{width:26px;height:9px;border-radius:99px;background:var(--accent)}
+.free-meter .dots i.used{background:rgba(255,255,255,.14)}
+.free-meter b{font-size:13.5px;display:block;line-height:1.4}
+.free-meter small{color:var(--dim);font-weight:600;font-size:12px;line-height:1.5;display:block}
+.example-btn{width:100%;margin-top:10px}
+.window-band{display:flex;gap:15px;align-items:flex-start;border:1px solid var(--accent);background:rgba(255,255,255,.045);border-radius:16px;padding:17px 19px;margin-top:20px}
+.window-band svg{flex:none;margin-top:2px}
+.window-band b{font-family:Sora,"Hind Siliguri";font-size:16.5px;display:block;line-height:1.45}
+.window-band p{margin:4px 0 0;color:var(--muted);font-size:13.5px;line-height:1.65}
+.window-band.warn{border-color:rgba(255,107,107,.55)}
+.alt-wrap{margin-top:20px;border-top:1px solid var(--line);padding-top:19px}
+.alt-wrap h4{margin:0 0 5px;font-family:Sora,"Hind Siliguri";font-size:15.5px}
+.alt-wrap p{margin:0 0 13px;color:var(--muted);font-size:13.5px;line-height:1.6}
+.alt-chips{display:flex;flex-wrap:wrap;gap:8px}
+.alt-chip{border:1px dashed rgba(255,255,255,.3);background:rgba(255,255,255,.03);color:#fff;border-radius:999px;padding:10px 15px;font-weight:700;font-size:13.5px;min-height:42px;text-align:left;line-height:1.45}
+.alt-chip:hover{border-color:var(--accent)}
+.alt-chip.on{background:var(--accent);color:#101a05;border-style:solid;border-color:var(--accent)}
+.result-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:20px}
+.result-actions .btn{flex:1;min-width:190px}
+.free-end{display:none;margin-top:16px;border:1px solid rgba(255,184,77,.5);background:rgba(255,184,77,.07);border-radius:15px;padding:15px 17px;font-size:13.5px;line-height:1.65;color:var(--muted)}
+.free-end.show{display:block}
+.free-end b{color:var(--amber)}
+.lock-state{text-align:center;padding:38px 18px}
+.lock-state .ic{width:64px;height:64px;border-radius:19px;background:rgba(255,184,77,.13);display:grid;place-items:center;margin:0 auto 18px}
+.lock-state h3{font-size:22px;margin-bottom:8px}
+.lock-state p{color:var(--muted);line-height:1.7;max-width:460px;margin:0 auto 22px;font-size:14.5px}
+.demo-reset{background:none;border:0;color:var(--dim);font-size:12.5px;font-weight:700;text-decoration:underline;margin-top:16px;min-height:36px}
+.queue-card{margin-top:22px;display:none}
+.queue-card.show{display:block}
+.queue-head{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:16px}
+.queue-head h3{margin:0}
+.queue-head .btn{margin-left:auto}
+.queue-list{display:grid;gap:10px}
+.queue-item{display:flex;gap:14px;align-items:center;border:1px solid var(--line);border-radius:15px;padding:14px 16px;background:rgba(255,255,255,.03);flex-wrap:wrap}
+.queue-item .q-score{flex:none;width:52px;height:52px;border-radius:14px;background:rgba(255,255,255,.06);display:grid;place-content:center;text-align:center}
+.queue-item .q-score b{font-family:Sora;font-size:18px;line-height:1;color:var(--accent)}
+.queue-item .q-score span{font-size:8.5px;font-weight:800;letter-spacing:.08em;color:var(--dim)}
+.queue-item .q-main{flex:1;min-width:200px}
+.queue-item .q-main b{display:block;font-size:14.5px;line-height:1.5}
+.queue-item .q-main small{color:var(--muted);font-weight:600;font-size:12.5px;line-height:1.55}
+.queue-item .q-del{border:1px solid var(--line);background:transparent;color:var(--muted);border-radius:999px;padding:8px 14px;font-weight:800;font-size:12.5px;min-height:38px}
+.queue-item .q-del:hover{color:var(--red);border-color:var(--red)}
+
 /* excel */
 .excel-shell{border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;background:rgba(14,20,34,.94);box-shadow:0 30px 70px rgba(0,0,0,.45)}
 .excel-bar{display:flex;align-items:center;gap:12px;flex-wrap:wrap;padding:16px 20px;background:linear-gradient(90deg,rgba(31,122,63,.4),rgba(14,20,34,.2));border-bottom:1px solid var(--line)}
@@ -373,14 +442,14 @@ footer{padding:44px 0 54px;color:var(--dim);font-size:13.5px;line-height:1.6}
       <span>ReelCheck<small data-i="logoSub"></small></span>
     </a>
     <nav class="nav-links" aria-label="Sections">
-      <a href="#check" data-i="navCheck"></a><a href="#excel" data-i="navReport"></a><a href="#radar" data-i="navRadar"></a>
-      <a href="#planner" data-i="navPlanner"></a><a href="#automation" data-i="navAuto"></a><a href="#pricing" data-i="navPremium"></a>
+      <a href="#linkcheck" data-i="navLink"></a><a href="#check" data-i="navCheck"></a><a href="#excel" data-i="navReport"></a><a href="#radar" data-i="navRadar"></a>
+      <a href="#planner" data-i="navPlanner"></a><a href="#pricing" data-i="navPremium"></a>
     </nav>
     <div class="lang" role="group" aria-label="Language / ভাষা">
       <button type="button" data-lang="bn" class="on">বাংলা</button>
       <button type="button" data-lang="en">English</button>
     </div>
-    <a class="btn btn-accent btn-nav" href="#check" data-i="navCta"></a>
+    <a class="btn btn-accent btn-nav" href="#linkcheck" data-i="navCta"></a>
   </div>
 </header>
 
@@ -393,7 +462,7 @@ footer{padding:44px 0 54px;color:var(--dim);font-size:13.5px;line-height:1.6}
         <h1><span data-i="heroH1a"></span><br><span class="grad" data-i="heroH1b"></span><br><span data-i="heroH1c"></span></h1>
         <p class="lede" data-i-html="heroLede"></p>
         <div class="hero-cta">
-          <a class="btn btn-accent" href="#check"><span data-i="heroCta1"></span>
+          <a class="btn btn-accent" href="#linkcheck"><span data-i="heroCta1"></span>
             <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
           <a class="btn btn-ghost" href="#radar" data-i="heroCta2"></a>
         </div>
@@ -440,8 +509,76 @@ footer{padding:44px 0 54px;color:var(--dim);font-size:13.5px;line-height:1.6}
     <div class="ticker" aria-hidden="true"><div class="ticker-track" id="ticker"></div></div>
   </div>
 
+  <!-- TOOL WORKSPACE: one tool at a time, click to switch -->
+  <div class="wrap tool-bar">
+    <nav class="tool-tabs" aria-label="Tools" role="tablist">
+      <a href="#linkcheck" class="on" role="tab" aria-selected="true" data-tool-tab="linkcheck"><span data-i="navLink"></span><span class="free-tag" data-i="freeTag"></span></a>
+      <a href="#check" role="tab" aria-selected="false" data-tool-tab="check" data-i="navCheck"></a>
+      <a href="#excel" role="tab" aria-selected="false" data-tool-tab="excel" data-i="navReport"></a>
+      <a href="#radar" role="tab" aria-selected="false" data-tool-tab="radar" data-i="navRadar"></a>
+      <a href="#planner" role="tab" aria-selected="false" data-tool-tab="planner" data-i="navPlanner"></a>
+    </nav>
+  </div>
+
+  <!-- LINK CHECK -->
+  <section id="linkcheck" class="tool-view active"><div class="wrap">
+    <div class="sec-head reveal">
+      <span class="kicker" data-i="linkKicker"></span>
+      <h2 data-i="linkH2"></h2>
+      <p data-i-html="linkP"></p>
+    </div>
+    <div class="checker">
+      <form class="card reveal" id="linkForm">
+        <div class="steps-row" aria-hidden="true">
+          <span class="on" data-i="step1"></span><span data-i="step2"></span><span data-i="step3"></span>
+        </div>
+        <h3 data-i="linkFormH3"></h3>
+        <p class="sub" data-i="linkFormSub"></p>
+        <div class="free-meter" id="freeMeter">
+          <span class="dots" aria-hidden="true"><i></i><i></i></span>
+          <span><b id="freeMeterT"></b><small id="freeMeterS"></small></span>
+        </div>
+        <div class="field"><label for="linkUrl" data-i="fLink"></label>
+          <div class="link-row" id="linkRow">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round"><path d="M10 14a5 5 0 0 0 7 0l3-3a5 5 0 0 0-7-7l-1.5 1.5M14 10a5 5 0 0 0-7 0l-3 3a5 5 0 0 0 7 7L12.5 18.5"/></svg>
+            <input type="url" id="linkUrl" inputmode="url" autocomplete="off" spellcheck="false">
+          </div>
+          <span class="plat-badge" id="platBadge"></span>
+          <span class="field-err" id="linkErr"></span>
+        </div>
+        <div class="field"><label for="linkNiche" data-i="fLinkNiche"></label>
+          <select id="linkNiche"></select></div>
+        <div class="field"><label data-i="fAccount"></label>
+          <div class="chips" data-group="linkAccount">
+            <button type="button" class="chip on" data-v="new" data-i="aNew"></button>
+            <button type="button" class="chip" data-v="growing" data-i="aGrow"></button>
+            <button type="button" class="chip" data-v="established" data-i="aEst"></button>
+          </div></div>
+        <div class="field"><label data-i="fStyle"></label>
+          <div class="chips" data-group="linkStyle">
+            <button type="button" class="chip" data-v="same" data-i="styleSame"></button>
+            <button type="button" class="chip on" data-v="twist" data-i="styleTwist"></button>
+            <button type="button" class="chip" data-v="different" data-i="styleDiff"></button>
+          </div></div>
+        <div class="field"><label for="linkNote" data-i="fNote"></label>
+          <textarea id="linkNote"></textarea></div>
+        <button class="btn btn-accent run-btn" type="submit" id="linkRunBtn"></button>
+        <button class="btn btn-ghost example-btn" type="button" id="linkExampleBtn"></button>
+        <p class="demo-note" data-i="linkDemoNote"></p>
+      </form>
+      <div class="card reveal" id="linkResult" aria-live="polite"></div>
+    </div>
+    <div class="card queue-card" id="queueCard">
+      <div class="queue-head">
+        <div><h3 data-i="queueH"></h3><p class="sub" style="margin:4px 0 0" data-i="queueSub"></p></div>
+        <button class="btn btn-ghost btn-sm" type="button" id="queueCopy"></button>
+      </div>
+      <div class="queue-list" id="queueList"></div>
+    </div>
+  </div></section>
+
   <!-- VIDEO CHECK -->
-  <section id="check"><div class="wrap">
+  <section id="check" class="tool-view"><div class="wrap">
     <div class="sec-head reveal">
       <span class="kicker" data-i="checkKicker"></span>
       <h2 data-i="checkH2"></h2>
@@ -524,7 +661,7 @@ footer{padding:44px 0 54px;color:var(--dim);font-size:13.5px;line-height:1.6}
   </div></section>
 
   <!-- DAILY EXCEL REPORT -->
-  <section id="excel"><div class="wrap">
+  <section id="excel" class="tool-view"><div class="wrap">
     <div class="sec-head reveal">
       <span class="kicker" data-i="excelKicker"></span>
       <h2 data-i="excelH2"></h2>
@@ -558,7 +695,7 @@ footer{padding:44px 0 54px;color:var(--dim);font-size:13.5px;line-height:1.6}
   </div></section>
 
   <!-- TREND RADAR -->
-  <section id="radar"><div class="wrap">
+  <section id="radar" class="tool-view"><div class="wrap">
     <div class="sec-head reveal">
       <span class="kicker" data-i="radarKicker"></span>
       <h2 data-i="radarH2"></h2>
@@ -572,7 +709,7 @@ footer{padding:44px 0 54px;color:var(--dim);font-size:13.5px;line-height:1.6}
   </div></section>
 
   <!-- NEW ID PLANNER -->
-  <section id="planner"><div class="wrap">
+  <section id="planner" class="tool-view"><div class="wrap">
     <div class="sec-head reveal">
       <span class="kicker" data-i="planKicker"></span>
       <h2 data-i="planH2"></h2>
@@ -705,16 +842,30 @@ var $$=function(s,c){return Array.prototype.slice.call((c||document).querySelect
    Trend titles always stay in the trend's own language. */
 var I18N={
 bn:{
- logoSub:"প্রিমিয়াম · প্রোটোটাইপ V2",navCheck:"ভিডিও চেক",navReport:"ডেইলি রিপোর্ট",navRadar:"ট্রেন্ড রাডার",navPlanner:"নতুন আইডি প্ল্যানার",navAuto:"অটোমেশন",navPremium:"প্রিমিয়াম",navCta:"ফ্রি চেক করুন",
+ logoSub:"প্রিমিয়াম · প্রোটোটাইপ V2",navLink:"লিংক চেক",navCheck:"ভিডিও চেক",navReport:"ডেইলি রিপোর্ট",navRadar:"ট্রেন্ড রাডার",navPlanner:"নতুন আইডি প্ল্যানার",navAuto:"অটোমেশন",navPremium:"প্রিমিয়াম",navCta:"লিংক চেক করুন",
  heroPill:"আপলোডের আগেই জানুন — রিচ পাবেন, নাকি ফ্লপ হবে",
  heroH1a:"রিল ছাড়ার আগেই",heroH1b:"পুরো অ্যানালাইসিস",heroH1c:"পেয়ে যান।",
- heroLede:"ভিডিও আপলোড দেওয়ার <b>আগেই</b> চেক করুন — হুক কেমন, এখন ডিমান্ড আছে কি না, কোন প্ল্যাটফর্মে কত রিচ পেতে পারেন, আর <b>ঠিক কী ঠিক করলে</b> স্কোর বাড়বে। বাংলা ক্রিয়েটরদের জন্য, ফেসবুক রিল সবার আগে।",
- heroCta1:"আমার রিল চেক করুন",heroCta2:"আজকের ট্রেন্ড দেখুন",
- proof1b:"৩ সেকেন্ড",proof1s:"হুক স্কোর চেক",proof2b:"৪ প্ল্যাটফর্ম",proof2s:"FB · YT · TikTok · IG",
+ heroLede:"কারো ভিডিও দেখে ভালো লাগলে <b>লিংকটা এনে চেক করুন</b> — আপনি নিজে এমন ভিডিও বানালে কেমন রিচ পাবেন, কত দিনের মধ্যে ছাড়তে হবে। নিজের রিলও আপলোডের <b>আগেই</b> চেক করুন — হুক, ডিমান্ড আর <b>ঠিক কী ঠিক করলে</b> স্কোর বাড়বে।",
+ heroCta1:"লিংক দিয়ে চেক করুন",heroCta2:"আজকের ট্রেন্ড দেখুন",
+ proof1b:"২টা ফ্রি",proof1s:"লিংক চেক, তারপর প্রিমিয়াম",proof2b:"৪ প্ল্যাটফর্ম",proof2s:"FB · YT · TikTok · IG",
  proof3b:"প্রতিদিন",proof3s:"প্রাইভেট এক্সেল রিপোর্ট",proof4b:"কনফিডেন্স %",proof4s:"ভুয়া ১০০% গ্যারান্টি নয়",
  lockTag:"● ট্রেন্ড লক",statDemand:"ডিমান্ড",statChange:"পরিবর্তন",statDays:"দিন ধরে ডিমান্ডে",statNext:"পরের রিপোর্ট",
  themeNote:"ট্রেন্ডে ক্লিক করলেই পুরো ওয়েবসাইটের থিম সেই ট্রেন্ডের রঙে বদলে যাবে — লাইভ সংস্করণে অটোমেশন নিজে থেকেই দিনের সেরা ট্রেন্ডের থিম বসিয়ে দেবে। উপরের সংখ্যাগুলো প্রোটোটাইপ ডেমো সিগন্যাল।",
- checkKicker:"০১ · ভিডিও চেক",checkH2:"আপনার রিলটা এখনই চেক করুন",
+
+ linkKicker:"০১ · লিংক চেক",linkH2:"অন্যের ভিডিওর লিংক দিন, নিজের রিচ জানুন",
+ linkP:"ফেসবুক, YouTube, TikTok বা Instagram-এ কোনো ভিডিও দেখে মনে হলো <b>“এমন ভিডিও বানালে আমার রিচ হবে তো?”</b> — লিংকটা এখানে বসান। এই মুহূর্তে ওই ধরনের ভিডিওর ডিমান্ড কেমন, আপনি বানালে কত রিচ পেতে পারেন, <b>কত দিনের মধ্যে ছাড়লে</b> কাজ হবে, আর কীভাবে বানাবেন — পুরো ইন্সট্রাকশনসহ রিপোর্ট পাবেন। <b>ফ্রিতে ২টা লিংক চেক</b>, তারপর প্রিমিয়ামে অনেকগুলো।",
+ freeTag:"২টা ফ্রি",step1:"১ · লিংক বসান",step2:"২ · ৩টা অপশন বাছুন",step3:"৩ · রিপোর্ট পান",
+ linkFormH3:"ভিডিওর লিংক চেক করুন",linkFormSub:"যে ভিডিওটা দেখে আগ্রহ জাগল, তার লিংকটা বসান।",
+ fLink:"ভিডিওর লিংক",linkPh:"https://www.facebook.com/reel/… বা YouTube / TikTok লিংক",
+ fLinkNiche:"ভিডিওটা কোন ধরনের?",fStyle:"আপনি কীভাবে বানাতে চান?",
+ styleSame:"হুবহু একই",styleTwist:"নিজের মতো করে (টুইস্ট)",styleDiff:"অন্যরকম অ্যাঙ্গেলে",
+ fNote:"নোট (ঐচ্ছিক) — অন্যভাবে বানাতে চাইলে লিখুন",
+ notePh:"যেমন: আমি গ্রামের সেটিংয়ে নিজের ক্যারেক্টার দিয়ে বানাতে চাই, ভয়েস আমার নিজের থাকবে…",
+ linkRun:"লিংক চেক করুন",linkRunning:"লিংক অ্যানালাইসিস হচ্ছে…",linkExample:"উদাহরণ দিয়ে দেখুন (ফ্রি চেক কমবে না)",
+ linkDemoNote:"প্রোটোটাইপ ডেমো সিগন্যাল — লাইভ সংস্করণে AI লিংক থেকে আসল ভিডিও, ভিউ আর এনগেজমেন্ট টেনে অ্যানালাইসিস করবে। নোটটা এই পেজেই প্ল্যান বানাতে ব্যবহার হয়, কোথাও পাঠানো হয় না।",
+ queueH:"আমার পোস্টিং লিস্ট",queueSub:"যেগুলো বানাবেন বলে ঠিক করলেন — স্কোর আর সময় অনুযায়ী সাজানো। কোনটা আগে ছাড়বেন, এখান থেকে বুঝবেন।",
+ queueCopy:"লিস্ট কপি করুন",
+ checkKicker:"০২ · ভিডিও চেক",checkH2:"আপনার রিলটা এখনই চেক করুন",
  checkP:"প্ল্যাটফর্ম, নিশ আর অ্যাকাউন্টের তথ্য দিন — সঙ্গে সঙ্গে স্কোর, সম্ভাব্য রিচ আর ফিক্স লিস্ট পেয়ে যাবেন। প্রোটোটাইপে স্কোর আপনার দেওয়া তথ্য থেকে হিসাব হয়; লাইভ সংস্করণে AI আসল ভিডিও দেখে-শুনে অ্যানালাইসিস করবে।",
  formH3:"রিলের তথ্য",formSub:"যা ছাড়তে চান, তার তথ্য দিন। ৩০ সেকেন্ড লাগবে।",
  fPlatform:"প্ল্যাটফর্ম",fNiche:"নিশ / টপিক",fCountry:"টার্গেট দেশ",cBD:"বাংলাদেশ",cIN:"ভারত",cGlobal:"গ্লোবাল",
@@ -730,7 +881,7 @@ bn:{
  dialLabel:"রিল স্কোর",reachLowL:"সর্বনিম্ন",reachLowS:"হুক কাজ না করলে",reachMidL:"সম্ভাব্য রিচ",
  reachHighL:"ব্রেকআউট",reachHighS:"শেয়ারের ঢেউ এলে",curveH:"রিটেনশন কার্ভ — কোথায় মানুষ চলে যাবে",
  suggestL:"সাজেস্টেড টাইটেল + ক্যাপশন (কনটেন্টের নিজের ভাষায়)",
- excelKicker:"০২ · ডেইলি প্রাইভেট রিপোর্ট",excelH2:"প্রতিদিন সকালে অটোমেটিক এক্সেল রিপোর্ট",
+ excelKicker:"০৩ · ডেইলি প্রাইভেট রিপোর্ট",excelH2:"প্রতিদিন সকালে অটোমেটিক এক্সেল রিপোর্ট",
  excelP:"<span class='demo-flag'>প্রোটোটাইপ ডেমো ডেটা</span> — লাইভ সংস্করণে প্রতিদিন আসল ডেটা দিয়ে অটো আপডেট হবে। কোন টপিকের ডিমান্ড কত %, কত দিন ধরে ডিমান্ডে আছে, কোনটা নতুন এসেছে, কোনটা শেষ — সব এক শিটে। <b>পুরো রিপোর্ট শুধু প্রিমিয়াম মেম্বারদের জন্য।</b> ফ্রিতে আজকের সেরা ৩টি দেখা যাবে। ট্রেন্ডের নাম সবসময় ট্রেন্ডের নিজের ভাষায় থাকবে।",
  excelSub:"অটো-জেনারেটেড · প্রতিদিন সকাল ৭টায় আপডেট · প্রোটোটাইপ ডেমো ডেটা",
  excelDl:"ফ্রি স্যাম্পল ডাউনলোড",excelUnlock:"পুরো রিপোর্ট আনলক করুন",
@@ -738,25 +889,25 @@ bn:{
  lockBannerT:"+ আরও ১৭টি টপিক লক করা আছে",
  lockBannerP:"হুক আইডিয়া, কম্পিটিশন লেভেল, কোন দেশে চলবে, আজ কী বানাবেন — পুরো শিট প্রিমিয়ামে।",
  lockBannerBtn:"প্রিমিয়াম নিন",daysWord:"দিন",
- radarKicker:"০৩ · ট্রেন্ড রাডার",radarH2:"এখন কোনটা উঠছে, কোনটা শেষ",
+ radarKicker:"০৪ · ট্রেন্ড রাডার",radarH2:"এখন কোনটা উঠছে, কোনটা শেষ",
  radarP:"স্যাচুরেশন আসার আগেই ট্রেন্ড ধরুন। কার্ডে ক্লিক করলেই পুরো ওয়েবসাইট সেই ট্রেন্ডের থিমে বদলে যাবে। <span class='demo-flag'>সংখ্যাগুলো প্রোটোটাইপ ডেমো ডেটা</span> — লাইভ ডেটা যুক্ত হলে প্রতিদিন আসল ডিমান্ড দিয়ে আপডেট হবে, আর দিনের সেরা ট্রেন্ডের ছবি-থিম নিজে থেকেই পুরো ওয়েবে বসে যাবে।",
  deadT:"ডেড ট্রেন্ড সতর্কতা: মোটিভেশন কোট রিল ও গেম ক্লিপ শর্টস",
  deadP:"ডিমান্ড পড়ে গেছে (−৯% ও −১৫%), একই ধরনের ভিডিওতে ফিড ভরে গেছে, রিইউজড ক্লিপে মনিটাইজেশন ঝুঁকিও আছে। এখন এগুলো বানানো মানে সময় নষ্ট — রাডার আগেই সতর্ক করে দেবে।",
- planKicker:"০৪ · নতুন আইডি প্ল্যানার",planH2:"নতুন আইডি খুললে কী হবে?",
+ planKicker:"০৫ · নতুন আইডি প্ল্যানার",planH2:"নতুন আইডি খুললে কী হবে?",
  planP:"নিশ বেছে নিন — প্রথম ১০ ভিডিওর প্ল্যান, মনিটাইজেশনের সম্ভাবনা আর গ্রোথের সময় সাজিয়ে দেব। আন্দাজে নয়, ডিমান্ড ডেটা দিয়ে।",
  planFormH3:"আপনার প্ল্যান সাজান",planFormSub:"কোন নিশে নতুন পেজ / চ্যানেল খুলতে চান?",
  planBtn:"১০ ভিডিওর প্ল্যান বানান",planNote:"প্রোটোটাইপ প্ল্যান — লাইভ সংস্করণে ডেইলি ট্রেন্ড ডেটা দিয়ে প্ল্যান আপডেট হবে।",
- autoKicker:"০৫ · AI অটোমেশন",autoH2:"পেছনে AI কাজ করবে, আপনি শুধু রিপোর্ট পাবেন",
+ autoKicker:"০৬ · AI অটোমেশন",autoH2:"পেছনে AI কাজ করবে, আপনি শুধু রিপোর্ট পাবেন",
  autoP:"ব্যবহারকারী ভিডিও আপলোড দেবেন — বাকি সব অটোমেটিক। কেউ ম্যানুয়ালি চেক করবে না। AI হলো মাথা, ট্রেন্ড ডেটা হলো চোখ — নির্ভুল রিপোর্টের জন্য দুটোই লাগবে।",
  signalA:"সিগন্যাল",signalB:"হলে",signalC:"সফল হওয়ার ব্যান্ড",
  signalP:"আমরা ১০০% গ্যারান্টি দিই না — কেউ দিলে সেটা ভুয়া। ডিমান্ড সিগন্যাল ৯০ হলে আমরা বলব সফল হওয়ার সম্ভাবনা ৮০–৮৫% ব্যান্ডে, কারণসহ। নিজের পেজের আগের রেজাল্ট থেকে সিস্টেম শিখলে এই ব্যান্ড দিন দিন আরও নির্ভুল হবে।",
- featKicker:"০৬ · প্রিমিয়াম ফিচার",featH2:"শুধু স্কোর নয় — পুরো গ্রোথ সিস্টেম",
+ featKicker:"০৭ · প্রিমিয়াম ফিচার",featH2:"শুধু স্কোর নয় — পুরো গ্রোথ সিস্টেম",
  featP:"স্কোর দিয়ে কেউ টাকা দেয় না। প্রিমিয়াম হবে তখনই, যখন রিপোর্ট বলবে কেন স্কোর কম, কী ঠিক করলে বাড়বে, আর কোথায় কখন ছাড়লে রিচ পাবেন।",
- priceKicker:"০৭ · প্রিমিয়াম প্ল্যান",priceH2:"আগে ফ্রিতে দেখুন, ভালো লাগলে প্রিমিয়াম",
+ priceKicker:"০৮ · প্রিমিয়াম প্ল্যান",priceH2:"আগে ফ্রিতে দেখুন, ভালো লাগলে প্রিমিয়াম",
  priceP:"বাংলাদেশি ক্রিয়েটরদের জন্য বিকাশে ছোট প্যাক। ফ্রিতে স্কোর দেখুন — ফিক্স লিস্ট আর পুরো ডেইলি রিপোর্ট প্রিমিয়ামে।",
  perWeekly:"সাপ্তাহিক",perMonthly:"মাসিক",
  priceNote:"প্রোটোটাইপ প্রাইসিং — লঞ্চের আগে চূড়ান্ত দাম ঠিক করা হবে। পেমেন্ট বিকাশ / নগদ দিয়ে হবে।",
- launchKicker:"০৮ · লাইভ করা: ফ্রি বনাম পেইড",launchH2:"কী ফ্রিতে হবে, কোথায় টাকা লাগবে",
+ launchKicker:"০৯ · লাইভ করা: ফ্রি বনাম পেইড",launchH2:"কী ফ্রিতে হবে, কোথায় টাকা লাগবে",
  launchP:"ওয়েবসাইট লাইভ করা ফ্রিতেই শুরু করা যায়। টাকা লাগবে তখনই, যখন আসল AI অ্যানালাইসিস, লাইভ ডেটা আর পেমেন্ট চালু হবে — আর সেই খরচ প্রিমিয়াম সাবস্ক্রিপশন থেকেই উঠবে।",
  freeH3:"ফ্রিতে যা হবে",freeSub:"শুরুতে কোনো খরচ ছাড়াই লাইভ করা যায়।",
  paidH3:"পেইড লাগবে যেখানে",paidSub:"বড় ফিচার আর বেশি ব্যবহারকারীর জন্য।",
@@ -780,16 +931,30 @@ bn:{
  popular:"সবচেয়ে জনপ্রিয়",perWeek:"/ সপ্তাহ",perMonth:"/ মাস",alwaysFree:"সবসময় ফ্রি"
 },
 en:{
- logoSub:"PREMIUM · PROTOTYPE V2",navCheck:"Video Check",navReport:"Daily Report",navRadar:"Trend Radar",navPlanner:"New ID Planner",navAuto:"Automation",navPremium:"Premium",navCta:"Free Check",
+ logoSub:"PREMIUM · PROTOTYPE V2",navLink:"Link Check",navCheck:"Video Check",navReport:"Daily Report",navRadar:"Trend Radar",navPlanner:"New ID Planner",navAuto:"Automation",navPremium:"Premium",navCta:"Check a Link",
  heroPill:"Know before you upload — reach, or flop",
  heroH1a:"Get the full",heroH1b:"reel analysis",heroH1c:"before you post.",
- heroLede:"Check your video <b>before</b> uploading — how strong the hook is, whether demand exists right now, how much reach each platform can give you, and <b>exactly what to fix</b> to raise the score. Built for Bangla creators, Facebook Reels first.",
- heroCta1:"Check My Reel",heroCta2:"See Today's Trends",
- proof1b:"3 sec",proof1s:"Hook score check",proof2b:"4 platforms",proof2s:"FB · YT · TikTok · IG",
+ heroLede:"Saw a video you like? <b>Paste its link and check</b> — how much reach you would get making one like it, and how many days you have to post it. Check your own reel <b>before</b> uploading too — hook, demand, and <b>exactly what to fix</b> to raise the score.",
+ heroCta1:"Check a Video Link",heroCta2:"See Today's Trends",
+ proof1b:"2 free",proof1s:"Link checks, then premium",proof2b:"4 platforms",proof2s:"FB · YT · TikTok · IG",
  proof3b:"Daily",proof3s:"Private Excel report",proof4b:"Confidence %",proof4s:"No fake 100% guarantee",
  lockTag:"● TREND LOCK",statDemand:"Demand",statChange:"Change",statDays:"Days in demand",statNext:"Next report",
  themeNote:"Tap a trend and the whole website re-themes itself in that trend's colours — in the live version, automation will set the day's top trend theme by itself. Numbers above are prototype demo signals.",
- checkKicker:"01 · Video Check",checkH2:"Check your reel right now",
+
+ linkKicker:"01 · Link Check",linkH2:"Paste someone's video link, know your reach",
+ linkP:"Saw a video on Facebook, YouTube, TikTok or Instagram and thought <b>“would a video like this get reach for me?”</b> — paste the link here. How much demand this type of video has right now, how much reach you could get, <b>within how many days</b> you must post, and exactly how to make it — a full instruction report. <b>2 link checks free</b>, then many more on premium.",
+ freeTag:"2 FREE",step1:"1 · Paste link",step2:"2 · Pick 3 options",step3:"3 · Get report",
+ linkFormH3:"Check a video link",linkFormSub:"Paste the link of the video that caught your eye.",
+ fLink:"Video link",linkPh:"https://www.facebook.com/reel/… or a YouTube / TikTok link",
+ fLinkNiche:"What type of video is it?",fStyle:"How do you want to make it?",
+ styleSame:"Exact same",styleTwist:"My own version (twist)",styleDiff:"A different angle",
+ fNote:"Note (optional) — want it differently? Write it here",
+ notePh:"e.g. I want a village setting with my own character, my own voice…",
+ linkRun:"Check This Link",linkRunning:"Analysing link…",linkExample:"See an example (doesn't use a free check)",
+ linkDemoNote:"Prototype demo signal — in the live version AI pulls the real video, views and engagement from the link and analyses them. Your note is used on this page to build the plan; it is not sent anywhere.",
+ queueH:"My Posting List",queueSub:"The ones you decided to make — ordered by score and timing. See at a glance what to post first.",
+ queueCopy:"Copy List",
+ checkKicker:"02 · Video Check",checkH2:"Check your reel right now",
  checkP:"Give the platform, niche and account details — get the score, expected reach and fix list instantly. In this prototype the score is calculated from your inputs; in the live version AI will watch and listen to the actual video.",
  formH3:"Reel details",formSub:"Tell us about the reel you want to post. Takes 30 seconds.",
  fPlatform:"Platform",fNiche:"Niche / Topic",fCountry:"Target country",cBD:"Bangladesh",cIN:"India",cGlobal:"Global",
@@ -805,7 +970,7 @@ en:{
  dialLabel:"REEL SCORE",reachLowL:"Low case",reachLowS:"If the hook fails",reachMidL:"Expected reach",
  reachHighL:"Breakout",reachHighS:"If a share wave hits",curveH:"Retention curve — where people leave",
  suggestL:"Suggested title + caption (in the content's own language)",
- excelKicker:"02 · Daily Private Report",excelH2:"Automatic Excel report every morning",
+ excelKicker:"03 · Daily Private Report",excelH2:"Automatic Excel report every morning",
  excelP:"<span class='demo-flag'>Prototype demo data</span> — the live version auto-updates daily with real data. Every topic's demand %, how many days it has been in demand, what's new, what's finished — one sheet. <b>The full report is for premium members only.</b> Free users see today's top 3. Trend names always stay in the trend's own language.",
  excelSub:"Auto-generated · Updated daily at 7 AM · Prototype demo data",
  excelDl:"Download Free Sample",excelUnlock:"Unlock Full Report",
@@ -813,25 +978,25 @@ en:{
  lockBannerT:"+ 17 more topics are locked",
  lockBannerP:"Hook ideas, competition level, which country it will run in, what to make today — the full sheet is premium.",
  lockBannerBtn:"Get Premium",daysWord:"days",
- radarKicker:"03 · Trend Radar",radarH2:"What's rising now, what's finished",
+ radarKicker:"04 · Trend Radar",radarH2:"What's rising now, what's finished",
  radarP:"Catch trends before saturation. Tap any card and the whole website re-themes itself around that trend. <span class='demo-flag'>Numbers are prototype demo data</span> — once live data connects, this updates daily with real demand, and the day's top trend imagery themes the entire site automatically.",
  deadT:"Dead trend warning: motivation quote reels & game clip shorts",
  deadP:"Demand is falling (−9% and −15%), feeds are flooded with the same format, and reused clips carry monetization risk. Making these now wastes time — the radar warns you first.",
- planKicker:"04 · New ID Planner",planH2:"Opening a new ID? Here's what happens",
+ planKicker:"05 · New ID Planner",planH2:"Opening a new ID? Here's what happens",
  planP:"Pick a niche — get a first-10-videos plan, monetization chance and growth timeline. Based on demand data, not guesswork.",
  planFormH3:"Build your plan",planFormSub:"Which niche is the new page / channel for?",
  planBtn:"Build My 10-Video Plan",planNote:"Prototype plan — the live version updates the plan with daily trend data.",
- autoKicker:"05 · AI Automation",autoH2:"AI works behind the scenes, you just get the report",
+ autoKicker:"06 · AI Automation",autoH2:"AI works behind the scenes, you just get the report",
  autoP:"The user uploads a video — everything else is automatic. Nobody checks manually. AI is the brain, trend data is the eyes — an accurate report needs both.",
  signalA:"Signal",signalB:"means a",signalC:"success band",
  signalP:"We never promise 100% — anyone who does is faking it. A demand signal of 90 means we call an 80–85% success band, with reasons. As the system learns from your own page's past results, that band gets sharper every day.",
- featKicker:"06 · Premium Features",featH2:"Not just a score — a full growth system",
+ featKicker:"07 · Premium Features",featH2:"Not just a score — a full growth system",
  featP:"Nobody pays for a score. It becomes premium when the report says why the score is low, what fix raises it, and where and when to post for reach.",
- priceKicker:"07 · Premium Plans",priceH2:"Try free first, upgrade when it works",
+ priceKicker:"08 · Premium Plans",priceH2:"Try free first, upgrade when it works",
  priceP:"Small bKash packs for Bangladeshi creators. See the score free — the fix list and full daily report are premium.",
  perWeekly:"Weekly",perMonthly:"Monthly",
  priceNote:"Prototype pricing — final prices will be set before launch. Payment via bKash / Nagad.",
- launchKicker:"08 · Going Live: Free vs Paid",launchH2:"What is free, and where money is needed",
+ launchKicker:"09 · Going Live: Free vs Paid",launchH2:"What is free, and where money is needed",
  launchP:"The website can go live for free. Money is needed only when real AI analysis, live data and payments switch on — and premium subscriptions cover that cost.",
  freeH3:"What works free",freeSub:"Launch with zero cost to start.",
  paidH3:"Where paid is needed",paidSub:"For big features and more users.",
@@ -931,7 +1096,7 @@ var COUNTRY_FIT={Bangladesh:1.0,India:0.86,USA:0.55,Global:0.72};
 var BEST_TIME={
  Facebook:{bn:"সন্ধ্যা ৭–৯টা",en:"7–9 PM"},YouTube:{bn:"দুপুর ১২–২টা / রাত ৮টা",en:"12–2 PM / 8 PM"},
  TikTok:{bn:"রাত ৯–১১টা",en:"9–11 PM"},Instagram:{bn:"সন্ধ্যা ৬–৮টা",en:"6–8 PM"}};
-var state={platform:"Facebook",country:"Bangladesh",account:"new",hook:"question",planPlatform:"Facebook",theme:"doomsday"};
+var state={platform:"Facebook",country:"Bangladesh",account:"new",hook:"question",planPlatform:"Facebook",theme:"doomsday",linkAccount:"new",linkStyle:"twist"};
 var toggles={caption:true,voice:true,trend:true};
 var period="weekly";
 
@@ -1034,8 +1199,8 @@ function fillNicheSelects(){
   var opts=Object.keys(NICHES).map(function(k){
     return "<option value='"+k+"'>"+NICHES[k].label[lang]+"</option>";
   }).join("");
-  var a=$("#niche"),b=$("#planNiche"),av=a.value||"farming",bv=b.value||"farming";
-  a.innerHTML=opts;b.innerHTML=opts;a.value=av;b.value=bv;
+  var a=$("#niche"),b=$("#planNiche"),c=$("#linkNiche"),av=a.value||"farming",bv=b.value||"farming",cv=c.value||"horror";
+  a.innerHTML=opts;b.innerHTML=opts;c.innerHTML=opts;a.value=av;b.value=bv;c.value=cv;
 }
 
 /* ================= VIDEO CHECK ================= */
@@ -1183,6 +1348,319 @@ $("#checkForm").addEventListener("submit",function(e){
 });
 $("#niche").addEventListener("change",function(){runCheck(false);});
 
+/* ================= LINK CHECK =================
+   Paste any video link -> demand now, your expected reach,
+   posting window, remake instructions, alternative angles,
+   note-based custom plan, and a posting list.
+   Free: 2 checks per session (in-memory). Then premium lock.
+   Prototype: scores are demo signals from niche + link seed;
+   live version pulls real views/engagement via AI + data engine. */
+var LT={
+ bn:{
+  freeLeft:function(n){return "ফ্রি লিংক চেক বাকি: "+["০","১","২"][n]+"/২";},
+  freeLeftS:"ফ্রিতে ২টা পুরো রিপোর্ট দেখুন — ভালো লাগলে প্রিমিয়ামে অনেকগুলো চেক করুন।",
+  freeDone:"ফ্রি ২টা লিংক চেক শেষ",freeDoneS:"প্রিমিয়ামে মাসে ১০০টা, প্রোতে আনলিমিটেড লিংক চেক।",
+  platDetected:function(p){return "প্ল্যাটফর্ম ধরা পড়েছে: "+p;},
+  errEmpty:"আগে ভিডিওর লিংকটা বসান — ফেসবুক, YouTube, TikTok বা Instagram যেকোনো লিংক।",
+  errInvalid:"লিংকটা ঠিক মনে হচ্ছে না। ভিডিওর পেজ থেকে পুরো লিংকটা কপি করে বসান।",
+  exampleBadge:"উদাহরণ রিপোর্ট",yourBadge:"আপনার রিপোর্ট",
+  scoreLabel:"আপনার সম্ভাবনা",
+  vSame:"হুবহু ছাড়বেন না — নিজের করে বানান",
+  vSameS:"অন্যের ভিডিও হুবহু আবার ছাড়লে রিইউজড কনটেন্ট ধরা পড়ে, রিচ কমে, মনিটাইজেশন ঝুঁকি থাকে। একই আইডিয়া নিজের টুইস্টে বানালেই এই ডিমান্ডটা আপনার হবে।",
+  vStrong:"এটা বানালে রিচ পাওয়ার ভালো সুযোগ আছে",
+  vStrongS:"ডিমান্ড এখন উপরে, কম্পিটিশন এখনও সামলানো যায়। সময়ের মধ্যে নিজের মতো করে ছাড়লেই হবে।",
+  vGood:"বানানো যায় — টুইস্টটা ঠিকমতো দিলে",
+  vGoodS:"ডিমান্ড আছে, কিন্তু একই ধরনের ভিডিও বাড়ছে। নিজের অ্যাঙ্গেলটা পরিষ্কার রাখলেই রিচ আসবে।",
+  vRisky:"ঝুঁকিপূর্ণ — অ্যাঙ্গেল বদলে বানান",
+  vRiskyS:"এই ফরম্যাটে ফিড ভরে যাচ্ছে। হুবহু না বানিয়ে নিচের অন্য অ্যাঙ্গেলগুলোর একটা নিন।",
+  vSkip:"এখন এটা না বানানোই ভালো",
+  vSkipS:"ডিমান্ড পড়তির দিকে। সময়টা অন্য রাইজিং টপিকে দিলে রিচ বেশি পাবেন — ট্রেন্ড রাডার দেখুন।",
+  success:function(a,b){return "সফল হওয়ার সম্ভাবনা "+a+"–"+b+"%";},
+  daysIn:function(d){return d+" দিন ধরে ডিমান্ডে";},
+  mMomentum:"মূল ভিডিওর গতি (এখন)",mDemand:"এই ধরনের ভিডিওর ডিমান্ড",
+  mSat:"কম্পিটিশন (কম = ভালো)",mSafe:"কপিরাইট নিরাপত্তা",
+  windowT:function(d,date){return "আগামী "+d+" দিনের মধ্যে ছাড়ুন — "+date+"-এর আগে";},
+  windowP:function(demand,after){return "এই সময়টাই গোল্ডেন উইন্ডো। ডিমান্ড এখন "+demand+"% — উইন্ডো পার হলে প্রায় "+after+"%-এ নেমে যেতে পারে, তখন একই ভিডিওতেও রিচ কমবে। আজ-কালের মধ্যে শুট করে ফেলুন।";},
+  windowWarnT:"ডিমান্ড শেষের দিকে — তাড়াহুড়ো করে বানাবেন না",
+  windowWarnP:"এই ধরনের ভিডিওর সময় প্রায় শেষ। বানাতেই চাইলে একদম নতুন অ্যাঙ্গেল ছাড়া রিচ পাওয়া কঠিন হবে।",
+  instrH:"কীভাবে বানাবেন — ধাপে ধাপে ইন্সট্রাকশন",
+  sTime:"কখন ছাড়বেন",sHook:"প্রথম ৩ সেকেন্ডের হুক",sTwist:"নিজের টুইস্টটা কোথায় দেবেন",
+  sNote:"আপনার নোট অনুযায়ী প্ল্যান",sTitle:"টাইটেল + ক্যাপশন",sPost:"ছাড়ার পর প্রথম ১ ঘণ্টা",
+  twistSame:"মূল ভিডিওর কাঠামোটা রাখুন, কিন্তু নিজের ক্যারেক্টার, নিজের ভয়েস আর নিজের সেটিং ব্যবহার করুন। হুবহু ক্লিপ, সাউন্ড বা লেখা তুলে দেবেন না।",
+  twistOwn:"আইডিয়াটা একই রাখুন, উপস্থাপনাটা নিজের করুন — নিজের মুখ/ক্যারেক্টার, নিজের উদাহরণ, শেষে নিজের টুইস্ট। দর্শক যেন বোঝে এটা আপনার ভিডিও, কপি নয়।",
+  twistDiff:"মূল টপিকটা ধরে একদম অন্য দিক থেকে শুরু করুন — উল্টো প্রশ্ন, অন্য চরিত্রের চোখে, বা “যা কেউ বলেনি” অ্যাঙ্গেলে। নিচের অ্যাঙ্গেলগুলো থেকে একটা বেছে নিলে প্ল্যানটা সেই অনুযায়ী সাজবে।",
+  noteBody:function(note){return "আপনি লিখেছেন: “"+note+"” — এই প্ল্যানটা সেই অনুযায়ীই সাজানো। শুটের আগে এই নোটটা ধরে সেটিং, ক্যারেক্টার আর ভয়েস ঠিক করে নিন, হুকটা প্রথম ৩ সেকেন্ডেই রাখুন।";},
+  postBody:function(time){return time+"-এ ছাড়ুন। পিন কমেন্টে একটা প্রশ্ন রাখুন, প্রথম ১ ঘণ্টায় প্রতিটি কমেন্টের উত্তর দিন। ২৪ ঘণ্টা পর আসল রিচটা এই রিপোর্টের সঙ্গে মিলিয়ে দেখুন — মিলল কি না, সেটাই পরের ভিডিওর শিক্ষা।";},
+  altH:"অন্যরকম বানাতে চান?",altP:"একই ডিমান্ড ধরে অন্য অ্যাঙ্গেলে বানালে কম্পিটিশন কমে, রিচের সুযোগ বাড়ে। একটায় ক্লিক করলেই ইন্সট্রাকশন সেই অনুযায়ী বদলে যাবে — ফ্রি চেক কমবে না।",
+  angleChosen:function(a){return "অ্যাঙ্গেল বেছে নেওয়া হয়েছে: "+a;},
+  addQueue:"পোস্টিং লিস্টে যোগ করুন",addedQueue:"পোস্টিং লিস্টে যোগ হয়েছে",
+  queueDup:"এটা আগেই পোস্টিং লিস্টে আছে",
+  priority:"আগে বানান",windowLeft:function(d){return d+" দিনের উইন্ডো";},
+  remove:"বাদ দিন",copyDone:"পোস্টিং লিস্ট কপি হয়েছে",copyFail:"কপি হয়নি — লিস্টটা স্ক্রিনশট নিয়ে রাখুন",
+  freeEnd:"<b>ফ্রি ২টা লিংক চেক শেষ।</b> এই রিপোর্টটা আপনারই থাকল। আরও ভিডিও চেক করতে প্রিমিয়ামে মাসে ১০০টা, প্রোতে আনলিমিটেড লিংক চেক পাবেন — প্রতিদিন নতুন ট্রেন্ড দেখলেই সঙ্গে সঙ্গে যাচাই করতে পারবেন।",
+  lockH:"ফ্রি লিংক চেক শেষ — প্রিমিয়ামে আনলক করুন",
+  lockP:"ফ্রিতে ২টা পুরো রিপোর্ট দেখেছেন। প্রিমিয়ামে মাসে ১০০টা লিংক চেক, প্রোতে আনলিমিটেড — সঙ্গে ডেইলি এক্সেল রিপোর্ট, ট্রেন্ড রাডার আর ফিক্স লিস্ট। বিকাশে ছোট প্যাক থেকে শুরু।",
+  lockBtn:"প্রিমিয়াম প্ল্যান দেখুন",unlockBtn:"প্রিমিয়ামে আনলক করুন",demoReset:"প্রোটোটাইপ ডেমো: আবার ২টা ফ্রি চেক চালু করুন",
+  toastDone:function(score){return "লিংক রিপোর্ট তৈরি — আপনার স্কোর "+score+"/100";},
+  midNote:"আপনি বানালে সম্ভাব্য",acct:{new:"নতুন আইডি",growing:"বাড়ন্ত পেজ",established:"প্রতিষ্ঠিত পেজ"},
+  styleName:{same:"হুবহু একই",twist:"নিজের টুইস্টে",different:"অন্য অ্যাঙ্গেলে"},
+  queueTitle:function(niche,style){return niche+" — "+style;}
+ },
+ en:{
+  freeLeft:function(n){return "Free link checks left: "+n+"/2";},
+  freeLeftS:"See 2 full reports free — if it helps, check many more on premium.",
+  freeDone:"Your 2 free link checks are done",freeDoneS:"Premium gives 100 a month, Pro is unlimited.",
+  platDetected:function(p){return "Platform detected: "+p;},
+  errEmpty:"Paste a video link first — Facebook, YouTube, TikTok or Instagram.",
+  errInvalid:"That link doesn't look right. Copy the full link from the video page and paste it.",
+  exampleBadge:"Example report",yourBadge:"Your report",
+  scoreLabel:"YOUR CHANCE",
+  vSame:"Don't repost it as-is — make your own version",
+  vSameS:"Reposting someone else's exact video counts as reused content: reach drops and monetization is at risk. Remake the same idea with your own twist and this demand becomes yours.",
+  vStrong:"Making this gives you a strong shot at reach",
+  vStrongS:"Demand is up and competition is still manageable. Post your own version inside the window.",
+  vGood:"Worth making — if the twist is right",
+  vGoodS:"Demand exists, but similar videos are multiplying. Keep your own angle clear and reach will follow.",
+  vRisky:"Risky — change the angle first",
+  vRiskyS:"Feeds are filling with this format. Take one of the alternative angles below instead of copying it.",
+  vSkip:"Better not to make this now",
+  vSkipS:"Demand is falling. Your time earns more reach on a rising topic — check the Trend Radar.",
+  success:function(a,b){return "Success chance "+a+"–"+b+"%";},
+  daysIn:function(d){return d+" days in demand";},
+  mMomentum:"Original video momentum (now)",mDemand:"Demand for this video type",
+  mSat:"Competition (lower = better)",mSafe:"Copyright safety",
+  windowT:function(d,date){return "Post within the next "+d+" days — before "+date;},
+  windowP:function(demand,after){return "This is the golden window. Demand is "+demand+"% now — after the window it can fall to about "+after+"%, and the same video earns less reach. Shoot it today or tomorrow.";},
+  windowWarnT:"Demand is nearly over — don't rush this one",
+  windowWarnP:"This video type's moment is almost finished. Without a completely new angle, reach will be hard to get.",
+  instrH:"How to make it — step-by-step instructions",
+  sTime:"When to post",sHook:"The first 3-second hook",sTwist:"Where your twist goes",
+  sNote:"Plan from your note",sTitle:"Title + caption",sPost:"First hour after posting",
+  twistSame:"Keep the original's structure, but use your own character, voice and setting. Never lift the exact clip, sound or text.",
+  twistOwn:"Keep the idea, make the presentation yours — your face/character, your example, your twist at the end. Viewers should feel it's your video, not a copy.",
+  twistDiff:"Keep the core topic but start from the opposite end — a reversed question, another character's view, or the “what nobody said” angle. Pick an angle below and the plan reshapes around it.",
+  noteBody:function(note){return "You wrote: “"+note+"” — this plan is built around that. Lock the setting, character and voice from your note before shooting, and keep the hook inside the first 3 seconds.";},
+  postBody:function(time){return "Post at "+time+". Pin a question in the comments and reply to every comment in the first hour. After 24 hours, compare the real reach with this report — that match is the lesson for your next video.";},
+  altH:"Want to make it differently?",altP:"A different angle on the same demand means less competition and a better shot at reach. Tap one and the instructions reshape around it — no free check used.",
+  angleChosen:function(a){return "Angle chosen: "+a;},
+  addQueue:"Add to Posting List",addedQueue:"Added to your posting list",
+  queueDup:"This is already in your posting list",
+  priority:"Make first",windowLeft:function(d){return d+"-day window";},
+  remove:"Remove",copyDone:"Posting list copied",copyFail:"Copy failed — screenshot the list instead",
+  freeEnd:"<b>Your 2 free link checks are done.</b> This report stays yours. Premium gives 100 link checks a month and Pro is unlimited — verify every new trend the moment you spot it.",
+  lockH:"Free link checks finished — unlock with premium",
+  lockP:"You've seen 2 full reports free. Premium gives 100 link checks a month, Pro is unlimited — plus the daily Excel report, Trend Radar and fix lists. Starts with a small bKash pack.",
+  lockBtn:"See Premium Plans",unlockBtn:"Unlock with Premium",demoReset:"Prototype demo: reset my 2 free checks",
+  toastDone:function(score){return "Link report ready — your score "+score+"/100";},
+  midNote:"expected if you make it",acct:{new:"New ID",growing:"Growing page",established:"Established"},
+  styleName:{same:"exact same",twist:"own twist",different:"different angle"},
+  queueTitle:function(niche,style){return niche+" — "+style;}
+ }
+};
+function esc(s){return String(s).replace(/[&<>"']/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c];});}
+var linkFreeLeft=2,lastLink=null,linkLockShown=false,postingQueue=[];
+function detectPlatform(url){
+  var u=url.toLowerCase();
+  if(u.indexOf("facebook.")>-1||u.indexOf("fb.watch")>-1||u.indexOf("fb.com")>-1)return "Facebook";
+  if(u.indexOf("youtube.")>-1||u.indexOf("youtu.be")>-1)return "YouTube";
+  if(u.indexOf("tiktok.")>-1)return "TikTok";
+  if(u.indexOf("instagram.")>-1)return "Instagram";
+  return null;
+}
+function hashSeed(str){var h=7;for(var i=0;i<str.length;i++){h=(h*31+str.charCodeAt(i))%100000;}return h;}
+function clamp(v,a,b){return Math.max(a,Math.min(b,Math.round(v)));}
+function computeLink(url,nicheKey,account,style,note,isExample){
+  var niche=NICHES[nicheKey],platform=detectPlatform(url)||"Facebook";
+  var seed=hashSeed(url+nicheKey);
+  var demand=clamp(niche.demand+(seed%13)-6,35,98);
+  var momentum=clamp(demand+(seed%11)-3,30,99);
+  var saturation=clamp(niche.comp+(seed%15)-7,20,92);
+  var days=2+seed%38;
+  var status=days<=7?"New":(demand>=82?"Rising":(demand>=68?"Peak":"Falling"));
+  var windowDays=demand>=92?6:demand>=86?10:demand>=80?14:demand>=74?21:30;
+  var styleFactor=style==="same"?0.58:style==="different"?0.92:1;
+  var score=clamp((demand*0.45+momentum*0.25+(100-saturation)*0.3)*styleFactor+(account==="new"?2:0),22,96);
+  var success=clamp(score*0.92,25,90);
+  var base=account==="new"?1600:account==="growing"?7000:26000;
+  var mid=base*(PLATFORM_FIT[platform]||0.85)*Math.pow(score/60,2.1)*(demand/75);
+  var copyRisk=style==="same"?88:style==="different"?12:24;
+  var altIdx=[seed%10,(seed+3)%10,(seed+6)%10];
+  return {url:url,platform:platform,nicheKey:nicheKey,account:account,style:style,note:note||"",
+    angle:"",isExample:!!isExample,demand:demand,momentum:momentum,saturation:saturation,
+    days:days,status:status,windowDays:windowDays,score:score,success:success,
+    low:mid*0.25,mid:mid,high:mid*(score>=75?4:2.5),copyRisk:copyRisk,
+    alts:altIdx.map(function(i){return niche.ideas[i];})};
+}
+function deadlineStr(days){
+  var d=new Date();d.setDate(d.getDate()+days);
+  return d.toLocaleDateString(lang==="bn"?"bn-BD":"en-GB",{day:"numeric",month:"long"});
+}
+function renderFreeMeter(){
+  var L=LT[lang],dots=$$("#freeMeter .dots i");
+  dots.forEach(function(d,i){d.classList.toggle("used",i>=linkFreeLeft);});
+  $("#freeMeterT").textContent=linkFreeLeft>0?L.freeLeft(linkFreeLeft):L.freeDone;
+  $("#freeMeterS").textContent=linkFreeLeft>0?L.freeLeftS:L.freeDoneS;
+  $("#linkRunBtn").textContent=linkFreeLeft>0?t("linkRun"):L.unlockBtn;
+}
+function renderLinkResult(d){
+  var L=LT[lang],niche=NICHES[d.nicheKey];
+  var verdict=d.style==="same"?[L.vSame,L.vSameS]:d.score>=78?[L.vStrong,L.vStrongS]:
+    d.score>=62?[L.vGood,L.vGoodS]:d.score>=48?[L.vRisky,L.vRiskyS]:[L.vSkip,L.vSkipS];
+  var bestTime=(BEST_TIME[d.platform]||BEST_TIME.Facebook)[lang];
+  var falling=d.demand<68||d.status==="Falling";
+  var steps=[];
+  steps.push([L.sTime,(falling?L.windowWarnP:L.windowT(d.windowDays,deadlineStr(d.windowDays))+" · "+bestTime),falling]);
+  steps.push([L.sHook,niche.hook[lang],false]);
+  steps.push([L.sTwist,d.angle?("“"+d.angle+"” — "+(d.style==="same"?L.twistSame:L.twistDiff)):
+    (d.style==="same"?L.twistSame:d.style==="different"?L.twistDiff:L.twistOwn),d.style==="same"]);
+  if(d.note)steps.push([L.sNote,L.noteBody(d.note),false]);
+  steps.push([L.sTitle,(d.angle?"“"+d.angle+"”":niche.title)+"  "+niche.tags,false]);
+  steps.push([L.sPost,L.postBody(bestTime),false]);
+  var meters=[[L.mMomentum,d.momentum,"var(--accent)"],[L.mDemand,d.demand,"#9a7bff"],
+    [L.mSat,100-d.saturation,"#ff5c8a"],[L.mSafe,100-d.copyRisk,"var(--cyan)"]];
+  $("#linkResult").innerHTML=
+    "<div class='report-top'><div class='big-dial'>"+
+      "<svg viewBox='0 0 148 148'><circle class='track' cx='74' cy='74' r='64'/>"+
+      "<circle class='val' id='linkDialVal' cx='74' cy='74' r='64' stroke-dasharray='402' stroke-dashoffset='402'/></svg>"+
+      "<div class='dial-center'><b id='linkScoreNum'>–</b><span>"+L.scoreLabel+"</span></div></div>"+
+      "<div><p class='verdict'>"+verdict[0]+"</p><p class='verdict-sub'>"+verdict[1]+"</p>"+
+      "<div class='badges'><span class='badge acc'>"+L.success(Math.max(20,d.success-7),d.success)+"</span>"+
+      "<span class='badge'>"+(d.isExample?L.exampleBadge:L.yourBadge)+" · "+d.platform+"</span>"+
+      "<span class='badge'>"+statusLabel(d.status)+" · "+L.daysIn(d.days)+"</span>"+
+      "<span class='badge'>"+L.acct[d.account]+" · "+L.styleName[d.style]+"</span></div></div></div>"+
+    "<div class='meters'>"+meters.map(function(m){
+      return "<div><div class='meter-head'><span>"+m[0]+"</span><b>"+m[1]+"/100</b></div>"+
+        "<div class='meter'><i style='width:0;background:"+m[2]+"' data-w='"+m[1]+"'></i></div></div>";
+    }).join("")+"</div>"+
+    "<div class='reach-grid'>"+
+      "<div class='reach-box'><span>"+t("reachLowL")+"</span><b>"+fmt(d.low)+"</b><small>"+t("reachLowS")+"</small></div>"+
+      "<div class='reach-box mid'><span>"+t("reachMidL")+"</span><b>"+fmt(d.mid)+"</b><small>"+L.midNote+"</small></div>"+
+      "<div class='reach-box'><span>"+t("reachHighL")+"</span><b>"+fmt(d.high)+"</b><small>"+t("reachHighS")+"</small></div></div>"+
+    "<div class='window-band"+(falling?" warn":"")+"'>"+
+      "<svg width='24' height='24' viewBox='0 0 24 24' fill='none' stroke='"+(falling?"#ff6b6b":"var(--accent)")+"' stroke-width='2.2' stroke-linecap='round'><circle cx='12' cy='12' r='9'/><path d='M12 7v5l3 3'/></svg>"+
+      "<div><b>"+(falling?L.windowWarnT:L.windowT(d.windowDays,deadlineStr(d.windowDays)))+"</b>"+
+      "<p>"+(falling?L.windowWarnP:L.windowP(d.demand,Math.max(30,d.demand-18)))+"</p></div></div>"+
+    "<h4 style='font-family:Sora,\"Hind Siliguri\";font-size:16px;margin:24px 0 4px'>"+L.instrH+"</h4>"+
+    "<div class='fix-list'>"+steps.map(function(s,i){
+      return "<div class='fix"+(s[2]?"":" good")+"'><span class='n'>"+(i+1)+"</span><div><b>"+s[0]+"</b><p>"+esc(s[1])+"</p></div></div>";
+    }).join("")+"</div>"+
+    "<div class='alt-wrap'><h4>"+L.altH+"</h4><p>"+L.altP+"</p><div class='alt-chips'>"+
+      d.alts.map(function(a){return "<button type='button' class='alt-chip bn"+(d.angle===a?" on":"")+"' data-angle='"+esc(a)+"'>"+esc(a)+"</button>";}).join("")+
+    "</div></div>"+
+    "<div class='result-actions'><button type='button' class='btn btn-accent' id='addQueueBtn'>"+L.addQueue+"</button>"+
+    "<a class='btn btn-ghost' href='#pricing'>"+L.lockBtn+"</a></div>"+
+    "<div class='free-end"+(!d.isExample&&linkFreeLeft===0?" show":"")+"'>"+L.freeEnd+"</div>";
+  var dial=$("#linkDialVal");
+  requestAnimationFrame(function(){requestAnimationFrame(function(){
+    dial.style.strokeDashoffset=402-(402*d.score/100);
+    $$("#linkResult .meter i").forEach(function(i){i.style.width=i.dataset.w+"%";});
+  });});
+  animateNum($("#linkScoreNum"),d.score);
+  $$("#linkResult .alt-chip").forEach(function(chip){
+    chip.addEventListener("click",function(){
+      d.angle=chip.dataset.angle;renderLinkResult(d);toast(L.angleChosen(d.angle));
+    });
+  });
+  $("#addQueueBtn").addEventListener("click",function(){addToQueue(d);});
+}
+function renderLinkLock(){
+  var L=LT[lang];
+  $("#linkResult").innerHTML="<div class='lock-state'>"+
+    "<div class='ic'><svg width='30' height='30' viewBox='0 0 24 24' fill='none' stroke='#ffb84d' stroke-width='2.2' stroke-linecap='round'><rect x='4' y='11' width='16' height='10' rx='2'/><path d='M8 11V7a4 4 0 0 1 8 0v4'/></svg></div>"+
+    "<h3>"+L.lockH+"</h3><p>"+L.lockP+"</p>"+
+    "<a class='btn btn-accent' href='#pricing'>"+L.lockBtn+"</a><br>"+
+    "<button type='button' class='demo-reset' id='demoReset'>"+L.demoReset+"</button></div>";
+  $("#demoReset").addEventListener("click",function(){
+    linkFreeLeft=2;linkLockShown=false;renderFreeMeter();
+    renderLinkResult(lastLink||exampleLink());
+  });
+}
+function exampleLink(){
+  return computeLink("https://www.youtube.com/shorts/example-horror","horror","new","twist","",true);
+}
+function addToQueue(d){
+  var L=LT[lang],niche=NICHES[d.nicheKey];
+  var title=d.angle||L.queueTitle(niche.label[lang],L.styleName[d.style]);
+  var key=d.url+"|"+title;
+  for(var i=0;i<postingQueue.length;i++)if(postingQueue[i].key===key){toast(L.queueDup);return;}
+  postingQueue.push({key:key,title:title,platform:d.platform,score:d.score,
+    windowDays:d.windowDays,success:d.success,niche:niche.label[lang]});
+  postingQueue.sort(function(a,b){return b.score-a.score;});
+  renderQueue();toast(L.addedQueue);
+  $("#queueCard").scrollIntoView({behavior:"smooth",block:"nearest"});
+}
+function renderQueue(){
+  var L=LT[lang],card=$("#queueCard");
+  card.classList.toggle("show",postingQueue.length>0);
+  $("#queueList").innerHTML=postingQueue.map(function(q,i){
+    return "<div class='queue-item'><span class='q-score'><b>"+q.score+"</b><span>SCORE</span></span>"+
+      "<span class='q-main'><b class='bn'>"+(i+1)+". "+esc(q.title)+"</b>"+
+      "<small>"+q.platform+" · "+L.success(Math.max(20,q.success-7),q.success)+" · "+L.windowLeft(q.windowDays)+
+      (q.windowDays<=10?" · <b style='color:var(--amber)'>"+L.priority+"</b>":"")+"</small></span>"+
+      "<button type='button' class='q-del' data-del='"+i+"'>"+L.remove+"</button></div>";
+  }).join("");
+  $$("#queueList .q-del").forEach(function(b){
+    b.addEventListener("click",function(){postingQueue.splice(+b.dataset.del,1);renderQueue();});
+  });
+}
+$("#queueCopy").addEventListener("click",function(){
+  var L=LT[lang];
+  var text=postingQueue.map(function(q,i){
+    return (i+1)+". "+q.title+" | "+q.platform+" | Score "+q.score+"/100 | "+L.windowLeft(q.windowDays);
+  }).join("\n");
+  function done(ok){toast(ok?L.copyDone:L.copyFail);}
+  if(navigator.clipboard&&navigator.clipboard.writeText){
+    navigator.clipboard.writeText(text).then(function(){done(true);},function(){done(false);});
+  }else{
+    var ta=document.createElement("textarea");ta.value=text;document.body.appendChild(ta);
+    ta.select();var ok=false;try{ok=document.execCommand("copy");}catch(e){}
+    ta.remove();done(ok);
+  }
+});
+var linkUrlEl=$("#linkUrl");
+linkUrlEl.addEventListener("input",function(){
+  var p=detectPlatform(linkUrlEl.value.trim()),badge=$("#platBadge");
+  $("#linkRow").classList.remove("err");$("#linkErr").classList.remove("show");
+  if(p){badge.textContent="✓ "+LT[lang].platDetected(p);badge.classList.add("show");}
+  else badge.classList.remove("show");
+});
+$("#linkForm").addEventListener("submit",function(e){
+  e.preventDefault();
+  var L=LT[lang],url=linkUrlEl.value.trim();
+  if(linkFreeLeft<=0){linkLockShown=true;renderLinkLock();
+    if(window.innerWidth<980)$("#linkResult").scrollIntoView({behavior:"smooth",block:"start"});return;}
+  var err="";
+  if(!url)err=L.errEmpty;
+  else if(!/^(https?:\/\/)?[\w-]+(\.[\w-]+)+(\/\S*)?$/.test(url))err=L.errInvalid;
+  if(err){
+    $("#linkRow").classList.add("err");
+    var errEl=$("#linkErr");errEl.textContent=err;errEl.classList.add("show");
+    linkUrlEl.focus();return;
+  }
+  var btn=$("#linkRunBtn");btn.textContent=t("linkRunning");btn.disabled=true;
+  setTimeout(function(){
+    lastLink=computeLink(url,$("#linkNiche").value,state.linkAccount,state.linkStyle,$("#linkNote").value.trim(),false);
+    linkFreeLeft--;linkLockShown=false;
+    renderFreeMeter();renderLinkResult(lastLink);
+    btn.disabled=false;renderFreeMeter();
+    toast(L.toastDone(lastLink.score));
+    if(window.innerWidth<980)$("#linkResult").scrollIntoView({behavior:"smooth",block:"start"});
+  },700);
+});
+$("#linkExampleBtn").addEventListener("click",function(){
+  linkLockShown=false;renderLinkResult(exampleLink());
+  if(window.innerWidth<980)$("#linkResult").scrollIntoView({behavior:"smooth",block:"start"});
+});
+function renderLinkSection(){
+  linkUrlEl.placeholder=t("linkPh");
+  $("#linkNote").placeholder=t("notePh");
+  $("#linkExampleBtn").textContent=t("linkExample");
+  $("#queueCopy").textContent=t("queueCopy");
+  renderFreeMeter();renderQueue();
+  if(linkLockShown)renderLinkLock();
+  else renderLinkResult(lastLink||exampleLink());
+}
+
 /* ================= EXCEL REPORT ================= */
 function renderExcel(){
   var today=new Date();
@@ -1273,8 +1751,8 @@ $("#planNiche").addEventListener("change",function(){runPlan(false);});
 /* ================= AUTOMATION + TRUST ================= */
 var PIPE=[
  {c:"#39d5e8",bg:"rgba(57,213,232,.14)",icon:'<path d="M12 16V4m0 0 5 5m-5-5L7 9M4 20h16"/>',
-  h:{bn:"১. ভিডিও আপলোড",en:"1. Video upload"},
-  p:{bn:"ব্যবহারকারী রিল আপলোড দেন বা তথ্য দেন। সিস্টেম ফ্রেম, অডিও, ক্যাপশন আলাদা করে।",en:"The user uploads a reel or enters details. The system separates frames, audio and captions."},
+  h:{bn:"১. লিংক বা ভিডিও দিন",en:"1. Link or video in"},
+  p:{bn:"ব্যবহারকারী অন্যের ভিডিওর লিংক বসান, নিজের রিল আপলোড দেন বা তথ্য দেন। সিস্টেম ফ্রেম, অডিও, ক্যাপশন আলাদা করে।",en:"The user pastes a video link, uploads their own reel, or enters details. The system separates frames, audio and captions."},
   who:{bn:"সিস্টেম",en:"System"}},
  {c:"#b7a6ff",bg:"rgba(124,92,255,.16)",icon:'<path d="M2 12s3.5-6 10-6 10 6 10 6-3.5 6-10 6-10-6-10-6Z"/><circle cx="12" cy="12" r="3"/>',
   h:{bn:"২. ভিডিও দেখা-শোনা",en:"2. Watch & listen"},
@@ -1328,6 +1806,7 @@ var ICONS={
  bell:'<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#ffb84d" stroke-width="2.2" stroke-linecap="round"><path d="M18 16H6c2-2 2-5 2-8a4 4 0 0 1 8 0c0 3 0 6 2 8Zm-8 4a2 2 0 0 0 4 0"/></svg>',
  target:'<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#c9f16f" stroke-width="2.2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.4" fill="#c9f16f"/></svg>',
  chart:'<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#b7a6ff" stroke-width="2.2" stroke-linecap="round"><path d="M4 20V10M10 20V4M16 20v-8M22 20H2"/></svg>',
+ link:'<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#c9f16f" stroke-width="2.2" stroke-linecap="round"><path d="M10 14a5 5 0 0 0 7 0l3-3a5 5 0 0 0-7-7l-1.5 1.5M14 10a5 5 0 0 0-7 0l-3 3a5 5 0 0 0 7 7L12.5 18.5"/></svg>',
  pen:'<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#ff5c8a" stroke-width="2.2" stroke-linecap="round"><path d="M12 20h9M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5Z"/></svg>'};
 var FEATURES=[
  ["warn",{bn:"ডেড ট্রেন্ড সতর্কতা",en:"Dead Trend Warning"},{bn:"“এটা এখন বানাবেন না, ডিমান্ড শেষ” — ফ্লপ হওয়ার আগেই বাঁচিয়ে দেবে।",en:"“Don't make this now, demand is over” — saved before the flop."},"Premium"],
@@ -1339,7 +1818,7 @@ var FEATURES=[
  ["compare",{bn:"২ সংস্করণ তুলনা",en:"2 Version Compare"},{bn:"একই ভিডিওর ২টা এডিট বা থাম্বনেইল — কোনটা ছাড়লে ভালো, বলে দেবে।",en:"Two edits or thumbnails of the same video — it tells you which to post."},"Premium"],
  ["rescue",{bn:"পুরনো ভিডিও রেসকিউ",en:"Old Video Rescue"},{bn:"পুরনো ফ্লপ ভিডিও কীভাবে রি-এডিট করে আবার ছাড়া যায়।",en:"How to re-edit an old flop and post it again."},"Premium"],
  ["bell",{bn:"ডেইলি অ্যালার্ট",en:"Daily Alert"},{bn:"“আজ এই টপিক উঠছে, এখন ছাড়লে রিচ পাবেন” — ফোনে অ্যালার্ট।",en:"“This topic is rising today, post now for reach” — straight to your phone."},"Premium"],
- ["target",{bn:"প্রেডিকশন বনাম আসল",en:"Prediction vs Real"},{bn:"আগে যা বলেছিলাম, পরে আসলে কেমন হলো — রেকর্ড থাকলেই আস্থা বাড়ে।",en:"What we predicted vs what happened — the record that builds trust."},"Free"],
+ ["link",{bn:"লিংক চেক — অন্যের ভিডিও, নিজের রিচ",en:"Link Check — Their Video, Your Reach"},{bn:"কারো ভিডিওর লিংক দিলেই জানুন আপনি বানালে কত রিচ, কত দিনের মধ্যে ছাড়তে হবে, কীভাবে বানাবেন। ফ্রিতে ২টা, প্রিমিয়ামে অনেকগুলো।",en:"Paste any video link to see your expected reach, your posting window, and how to make it. 2 free, many more on premium."},"Free + Premium"],
  ["chart",{bn:"নিজের পেজ থেকে শেখা",en:"Learns From Your Page"},{bn:"আগের কোনটা চলেছে, কোনটা চলেনি, কেন — সেই ডেটা থেকে প্রেডিকশন আরও নির্ভুল।",en:"What worked before, what didn't, and why — sharper predictions from your own data."},"Premium"],
  ["pen",{bn:"ক্যাপশন + বানান চেক",en:"Caption + Spelling Check"},{bn:"বাংলা ক্যাপশনের বানান, টাইমিং আর পড়া যায় কি না — সব চেক।",en:"Bangla caption spelling, timing and readability — all checked."},"Free + Premium"]
 ];
@@ -1357,7 +1836,7 @@ var crossSvg='<svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke
 var PLANS=[
  {name:{bn:"ফ্রি",en:"Free"},who:{bn:"আগে ট্রাই করে দেখুন",en:"Try it first"},weekly:0,monthly:0,
   cta:{bn:"ফ্রি শুরু করুন",en:"Start Free"},hot:false,feats:[
-   [1,{bn:"মাসে ৩টা ভিডিও চেক",en:"3 video checks a month"}],
+   [1,{bn:"২টা লিংক চেক + ভিডিও চেক ট্রাই",en:"2 link checks + video check trial"}],
    [1,{bn:"স্কোর + সম্ভাব্য রিচ",en:"Score + expected reach"}],
    [1,{bn:"আজকের সেরা ৩ ট্রেন্ড",en:"Today's top 3 trends"}],
    [0,{bn:"ফিক্স লিস্ট (লক করা)",en:"Fix list (locked)"}],
@@ -1365,7 +1844,7 @@ var PLANS=[
    [0,{bn:"নতুন আইডির পুরো প্ল্যান",en:"Full new ID plan"}]]},
  {name:{bn:"ক্রিয়েটর প্রিমিয়াম",en:"Creator Premium"},who:{bn:"নিয়মিত রিল ক্রিয়েটরদের জন্য",en:"For regular reel creators"},weekly:149,monthly:499,
   cta:{bn:"বিকাশে প্রিমিয়াম নিন",en:"Get Premium via bKash"},hot:true,feats:[
-   [1,{bn:"মাসে ৬০টা ভিডিও চেক",en:"60 video checks a month"}],
+   [1,{bn:"মাসে ১০০টা লিংক চেক + ৬০টা ভিডিও চেক",en:"100 link checks + 60 video checks a month"}],
    [1,{bn:"পুরো ফিক্স লিস্ট, সেকেন্ড ধরে",en:"Full fix list, second by second"}],
    [1,{bn:"ডেইলি প্রাইভেট এক্সেল রিপোর্ট",en:"Daily private Excel report"}],
    [1,{bn:"ট্রেন্ড রাডার + ডেড ট্রেন্ড সতর্কতা",en:"Trend Radar + dead trend warnings"}],
@@ -1373,7 +1852,7 @@ var PLANS=[
    [1,{bn:"ডেইলি ফোন অ্যালার্ট",en:"Daily phone alerts"}]]},
  {name:{bn:"প্রো / এজেন্সি",en:"Pro / Agency"},who:{bn:"একাধিক পেজ যাঁরা চালান",en:"For people running multiple pages"},weekly:399,monthly:1299,
   cta:{bn:"প্রো নিন",en:"Get Pro"},hot:false,feats:[
-   [1,{bn:"আনলিমিটেড ভিডিও চেক",en:"Unlimited video checks"}],
+   [1,{bn:"আনলিমিটেড লিংক + ভিডিও চেক",en:"Unlimited link + video checks"}],
    [1,{bn:"৫টা পেজ যুক্ত + লার্নিং",en:"5 pages connected + learning"}],
    [1,{bn:"কম্পিটিটর ওয়াচ",en:"Competitor watch"}],
    [1,{bn:"২ সংস্করণ তুলনা",en:"2 version compare"}],
@@ -1392,7 +1871,7 @@ function renderPricing(){
   }).join("");
   $$("#priceGrid [data-plan]").forEach(function(b){
     b.addEventListener("click",function(){
-      if(b.dataset.plan==="0"){$("#check").scrollIntoView({behavior:"smooth"});toast(t("toastFree"));}
+      if(b.dataset.plan==="0"){showTool("check",true);toast(t("toastFree"));}
       else toast(t("toastPaid"));
     });
   });
@@ -1427,6 +1906,7 @@ function renderLaunch(){
   $("#repoTree").innerHTML=
 "reelcheck-premium/\n"+
 "├─ <span class='dir'>web/</span>            <span class='cm'># "+(lang==="bn"?"প্রিমিয়াম ড্যাশবোর্ড (এই পেজ)":"premium dashboard (this page)")+"</span>\n"+
+"│  ├─ link-check    <span class='cm'># "+(lang==="bn"?"লিংক চেক + পোস্টিং লিস্ট":"link check + posting list")+"</span>\n"+
 "│  ├─ checker       <span class='cm'># "+(lang==="bn"?"ভিডিও চেক + রিপোর্ট":"video check + report")+"</span>\n"+
 "│  ├─ trend-radar   <span class='cm'># "+(lang==="bn"?"ডেইলি ডিমান্ড বোর্ড + থিম":"daily demand board + themes")+"</span>\n"+
 "│  └─ planner       <span class='cm'># "+(lang==="bn"?"নতুন আইডির প্ল্যান":"new ID plan")+"</span>\n"+
@@ -1439,6 +1919,8 @@ function renderLaunch(){
 "└─ <span class='dir'>docs/</span>           <span class='cm'># "+(lang==="bn"?"সেটআপ + আপডেট গাইড":"setup + update guide")+"</span>";
 }
 var FAQ=[
+ {q:{bn:"লিংক চেক কীভাবে কাজ করবে? অন্যের ভিডিও হুবহু ছাড়লে কী হবে?",en:"How does Link Check work? What if I repost the exact video?"},
+  a:{bn:"ফেসবুক, YouTube, TikTok বা Instagram-এর যেকোনো ভিডিওর লিংক বসালে রিপোর্ট বলবে — এই ধরনের ভিডিওর ডিমান্ড এখন কেমন, আপনি নিজে বানালে কত রিচ পেতে পারেন, কত দিনের মধ্যে ছাড়লে কাজ হবে, আর কীভাবে বানাবেন তার ইন্সট্রাকশন। হুবহু অন্যের ভিডিও আবার ছাড়লে রিইউজড কনটেন্টে রিচ কমে আর মনিটাইজেশন ঝুঁকি থাকে — তাই রিপোর্ট নিজের টুইস্ট দিয়ে বানানোর পথ দেখিয়ে দেবে। অন্যভাবে বানাতে চাইলে নোটে লিখে দিলে সেই অনুযায়ী প্ল্যান সাজিয়ে দেবে। ফ্রিতে ২টা লিংক চেক, প্রিমিয়ামে অনেকগুলো, প্রোতে আনলিমিটেড।",en:"Paste any Facebook, YouTube, TikTok or Instagram video link and the report tells you how much demand this type of video has now, how much reach you could get making your own, within how many days you should post, and instructions for how to make it. Reposting the exact video counts as reused content — reach drops and monetization is at risk — so the report shows the own-twist route instead. Want it differently? Write a note and the plan adapts to it. 2 link checks free, many more on premium, unlimited on Pro."}},
  {q:{bn:"রিচ কি ১০০% নির্ভুল হবে?",en:"Will reach prediction be 100% accurate?"},
   a:{bn:"না — আর কেউ বললে সেটা ভুয়া। ফেসবুক/YouTube অ্যালগরিদম ভেতরে কী করে, তা তারা প্রকাশ করে না। আমরা দেব ডেটা-ভিত্তিক স্কোর, সর্বনিম্ন–সম্ভাব্য–ব্রেকআউট রিচের রেঞ্জ আর কনফিডেন্স %, কারণসহ। সিগন্যাল ৯০ হলে সফল হওয়ার ব্যান্ড ৮০–৮৫% — নিজের পেজের আগের রেজাল্ট থেকে সিস্টেম শিখলে তা আরও নির্ভুল হবে।",en:"No — and anyone claiming that is faking it. Facebook/YouTube never publish how their algorithms work inside. We give a data-based score, a low–expected–breakout reach range and a confidence %, with reasons. A signal of 90 means an 80–85% success band — and it sharpens as the system learns from your page's past results."}},
  {q:{bn:"প্রোটোটাইপে কি আসল ভিডিও অ্যানালাইসিস হয়?",en:"Does the prototype analyse real video?"},
@@ -1458,6 +1940,34 @@ function renderFaq(){
   }).join("");
 }
 
+/* ================= TOOL VIEWS =================
+   One tool at a time: clicking a tab/nav item shows only that
+   tool's input + output, everything else stays hidden. */
+var TOOL_IDS=["linkcheck","check","excel","radar","planner"];
+function showTool(id,scroll){
+  if(TOOL_IDS.indexOf(id)<0)id="linkcheck";
+  TOOL_IDS.forEach(function(tid){
+    document.getElementById(tid).classList.toggle("active",tid===id);
+  });
+  $$("[data-tool-tab]").forEach(function(tab){
+    var on=tab.dataset.toolTab===id;
+    tab.classList.toggle("on",on);
+    tab.setAttribute("aria-selected",on?"true":"false");
+  });
+  try{history.replaceState(null,"","#"+id);}catch(e){}
+  if(scroll){
+    var bar=$(".tool-bar");
+    var y=bar.getBoundingClientRect().top+window.pageYOffset-76;
+    window.scrollTo({top:Math.max(0,y),behavior:"smooth"});
+  }
+}
+$$("a[href^='#']").forEach(function(a){
+  var id=a.getAttribute("href").slice(1);
+  if(TOOL_IDS.indexOf(id)<0)return;
+  a.addEventListener("click",function(e){e.preventDefault();showTool(id,true);});
+});
+if(TOOL_IDS.indexOf(location.hash.slice(1))>-1)showTool(location.hash.slice(1),false);
+
 /* ================= LANGUAGE APPLY ================= */
 function applyLang(next){
   lang=next;
@@ -1469,6 +1979,7 @@ function applyLang(next){
   $("#runBtn").textContent=t("runBtn");
   $("#planBtn").textContent=t("planBtn");
   fillNicheSelects();
+  renderLinkSection();
   renderThemeRow();
   setTheme(state.theme,false);
   renderTicker();
